@@ -1,0 +1,5 @@
+{
+  "name": "CodeByArt DWDM Simulator",
+  "description": "An interactive educational simulation of DWDM (Dense Wavelength Division Multiplexing) signal flow, featuring component details and AI-powered technical explanations.",
+  "requestFramePermissions": []
+}
